@@ -1924,7 +1924,6 @@ function printTetelek(list){
   h+=list.map(x=>'<section class="ptetel"><div class="pnum">'+x.n+'. tétel</div><h2>'+esc(x.t)+'</h2>'+
     '<div class="pbox"><b>Hivatalos tételszöveg:</b> '+esc(x.o)+'<div class="pmuted">Kapcsolódó fejezetek: '+esc(x.k)+'</div></div>'+
     '<h3>Gyakorlati eset</h3><p>'+esc(x.c)+'</p>'+
-    ((ANS[x.n]||[]).length?'<h3>Válasz az esetre</h3><ul>'+ANS[x.n].map(a=>'<li>'+esc(a)+'</li>').join("")+'</ul>':'')+
     '<h3>Kidolgozás</h3><div class="pkid">'+paras(x.n)+'</div>'+
     '<h3>Kulcspontok</h3><ul>'+x.p.map(a=>'<li>'+esc(a)+'</li>').join("")+'</ul></section>').join("");
   pa.innerHTML=h;
