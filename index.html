@@ -1923,7 +1923,7 @@ function printTetelek(list){
   if(all) h+='<section class="pcover"><h1>Jogi feladatok a gyakorlatban</h1><p>Adótanácsadó képzés – szóbeli tételsor kidolgozása (20 tétel)</p><p class="pmuted">Forrás: Szalai – Virágh – Kreisz: Jogi feladatok a gyakorlatban. Segédlet az Adótanácsadó képzés szóbeli tételsorához (Penta Unió, 2026), kiegészítve a hatályos jogszabályokkal.</p><ol>'+list.map(x=>'<li>'+esc(x.t)+'</li>').join("")+'</ol></section>';
   h+=list.map(x=>'<section class="ptetel"><div class="pnum">'+x.n+'. tétel</div><h2>'+esc(x.t)+'</h2>'+
     '<div class="pbox"><b>Hivatalos tételszöveg:</b> '+esc(x.o)+'<div class="pmuted">Kapcsolódó fejezetek: '+esc(x.k)+'</div></div>'+
-    '<h3>Gyakorlati eset</h3><p>'+esc(x.c)+'</p>'+
+    
     '<h3>Kidolgozás</h3><div class="pkid">'+paras(x.n)+'</div>'+
     '<h3>Kulcspontok</h3><ul>'+x.p.map(a=>'<li>'+esc(a)+'</li>').join("")+'</ul></section>').join("");
   pa.innerHTML=h;
